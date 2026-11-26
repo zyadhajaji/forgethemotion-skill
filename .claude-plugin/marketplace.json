@@ -1,0 +1,13 @@
+{
+  "name": "forgethemotion",
+  "owner": { "name": "Forge the Motion" },
+  "metadata": { "description": "Build and auto-improve animated websites from your coding agent with the Forge the Motion API." },
+  "plugins": [
+    {
+      "name": "forgethemotion",
+      "source": "./plugins/forgethemotion",
+      "description": "Generate cinematic, scroll-animated websites, make variations and auto-improve them through the Forge the Motion API.",
+      "version": "1.0.0"
+    }
+  ]
+}

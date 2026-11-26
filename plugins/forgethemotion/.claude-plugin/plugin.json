@@ -1,0 +1,27 @@
+{
+  "name": "forgethemotion",
+  "description": "Generate cinematic, scroll-animated websites, make variations and auto-improve them through the Forge the Motion API.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Forge the Motion"
+  },
+  "homepage": "https://forgethemotion.com/docs",
+  "keywords": [
+    "website-generator",
+    "landing-page",
+    "ai-website-builder",
+    "scroll-animation",
+    "motion-design",
+    "web-design",
+    "api-client",
+    "sdk",
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "ai-agents"
+  ],
+  "repository": "https://github.com/zyadhajaji/forgethemotion-skill",
+  "license": "MIT"
+}
